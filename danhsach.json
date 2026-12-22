@@ -1,5 +1,16 @@
 {
   "app": "SafeCall-list",
-  "version": "2026-12-22",
-  "numbers": []
+  "version": "2026-12-22b",
+  "numbers": [
+    { "v": "+639089518502", "t": "exact", "cat": "Giả danh công an", "name": "Giả CSGT báo phạt nguội",
+      "ngay": "2026-07-11", "nguon": "Công an TP Hải Phòng, theo cafef.vn: https://cafef.vn/cong-an-cong-bo-loat-so-dien-thoai-lua-dao-moi-nhat-tat-ca-nguoi-dan-chu-y-ngay-188260711144030336.chn" },
+    { "v": "+639286466055", "t": "exact", "cat": "Giả danh công an", "name": "Giả CSGT báo phạt nguội",
+      "ngay": "2026-07-11", "nguon": "Công an TP Hải Phòng, theo cafef.vn: https://cafef.vn/cong-an-cong-bo-loat-so-dien-thoai-lua-dao-moi-nhat-tat-ca-nguoi-dan-chu-y-ngay-188260711144030336.chn" },
+    { "v": "0364198940", "t": "exact", "cat": "Giả danh công an", "name": "Giả công an, dọa rửa tiền",
+      "ngay": "2026-12-04", "nguon": "Công an xã Thái Thụy (Hưng Yên), theo cafef.vn: https://cafef.vn/so-dien-thoai-nguoi-dan-khong-nghe-may-khong-ket-ban-zalo-188261205220103616.chn" },
+    { "v": "0392740481", "t": "exact", "cat": "Giả danh công an", "name": "Giả cán bộ trại tạm giam",
+      "ngay": "2026-04-20", "nguon": "Công an tỉnh Gia Lai, theo cafef.vn: https://cafef.vn/cong-an-chi-dich-danh-2-so-dien-thoai-lua-dao-nguoi-dan-khong-nen-bat-may-hay-goi-lai-18826042517190843.chn" },
+    { "v": "0389223208", "t": "exact", "cat": "Lừa đảo khác", "name": "Giả bên bán hàng, đòi tạm ứng",
+      "ngay": "2026-04-20", "nguon": "Công an tỉnh Gia Lai, theo cafef.vn: https://cafef.vn/cong-an-chi-dich-danh-2-so-dien-thoai-lua-dao-nguoi-dan-khong-nen-bat-may-hay-goi-lai-18826042517190843.chn" }
+  ]
 }
