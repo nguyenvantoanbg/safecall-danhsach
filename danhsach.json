@@ -2,6 +2,7 @@
   "app": "SafeCall-list",
   "version": "2026-12-22b",
   "numbers": [
+{ "v": "0912345678", "t": "exact", "cat": "Lừa đảo khác", "name": "Tên hiện khi gọi đến" },
     { "v": "+639089518502", "t": "exact", "cat": "Giả danh công an", "name": "Giả CSGT báo phạt nguội",
       "ngay": "2026-07-11", "nguon": "Công an TP Hải Phòng, theo cafef.vn: https://cafef.vn/cong-an-cong-bo-loat-so-dien-thoai-lua-dao-moi-nhat-tat-ca-nguoi-dan-chu-y-ngay-188260711144030336.chn" },
     { "v": "+639286466055", "t": "exact", "cat": "Giả danh công an", "name": "Giả CSGT báo phạt nguội",
